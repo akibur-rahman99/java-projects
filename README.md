@@ -32,7 +32,18 @@ Or in VS Code: **File > Open Folder** on one project folder, then press F5. Open
 
 ## Notes
 
-- Every project was compiled and started with JDK 23. Several had hard-coded paths from the original authors' PCs (`E:\...`, `D:\...`); these were changed to relative paths. The fixes are listed in each project's README.
+- Every project was compiled and started with JDK 23. Several had hard-coded paths from older PCs (`E:\...`, `D:\...`); these were changed to relative paths. The fixes are listed in each project's README.
 - Sample data files (names, phone numbers, e-mails) are made-up placeholders. The programs write to them when you register or transact, so your local copies will change.
-- Project folders were originally named by author: `java by anindo` (restaurant management), `java by ishtiaq` (skill swap), `java by mim` (hospital management and banking web app), `java by suba` (Tetris), `java by tanjimul` (student management). The two banking projects came from standalone archives with no author name.
+- All projects were written by Akibur Rahman for the AIUB CSE Semester 3 Java course. Some copies were shared with classmates, which is why the original folders carried other names; those folders were renamed here.
 - Images and GIFs are used only for these coursework demos and belong to their original owners.
+
+## Author
+
+Akibur Rahman, CSE student at AIUB.
+
+- GitHub: [akibur-rahman99](https://github.com/akibur-rahman99)
+- Portfolio: <https://akibur-rahman99.github.io/>
+
+## License
+
+The source code is released under the [MIT License](LICENSE). Images, GIFs and logos are third-party material used only for these coursework demos and are not covered by that licence.

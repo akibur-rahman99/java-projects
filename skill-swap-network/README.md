@@ -26,7 +26,7 @@ Demo user hard-coded in `aiub\Form3.java`: `testuser` / `testpassword`. Sign-ups
 
 ## What was fixed
 
-All 10 background images were loaded from `E:\JAVA programing\OOPProject\...`, a path that only existed on the author's old PC, so every window was blank with white text on grey. Changed them to relative file names (the images are in this folder).
+All 10 background images were loaded from `E:\JAVA programing\OOPProject\...`, a path that only existed on an old PC, so every window was blank with white text on grey. Changed them to relative file names (the images are in this folder).
 
 ## Notes
 

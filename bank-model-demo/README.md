@@ -26,8 +26,8 @@ No login in `Start`. (`BankLogin` and the other frames have no `main` and are on
 
 ## What was fixed
 
-All controllers read and wrote `D:\Project\Controllers\data\*.txt` (absolute path of the author's PC), which gave `FileNotFoundException` on any other machine. Changed to `Controllers/data/*.txt` (relative to this folder).
+All controllers read and wrote `D:\Project\Controllers\data\*.txt` (absolute path of an old PC), which gave `FileNotFoundException` on any other machine. Changed to `Controllers/data/*.txt` (relative to this folder).
 
 ## Notes
 
-Warning: every run of `Start` appends the same sample rows to `Controllers\data\*.txt` (that is how the author wrote it).
+Warning: every run of `Start` appends the same sample rows to `Controllers\data\*.txt` (by design of the demo).
