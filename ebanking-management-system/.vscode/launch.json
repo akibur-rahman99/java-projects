@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run EBanking Management System",
+      "request": "launch",
+      "mainClass": "Start",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

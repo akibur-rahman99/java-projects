@@ -1,0 +1,14 @@
+# build output
+bin/
+out/
+*.class
+
+# archives and local leftovers (kept on the PC, not uploaded)
+*.zip
+_archive_not_in_repo/
+
+# editor/OS noise
+.idea/
+*.log
+Thumbs.db
+.DS_Store

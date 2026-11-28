@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Restaurant Management System (RMS)",
+      "request": "launch",
+      "mainClass": "Start",
+      "cwd": "${workspaceFolder}",
+      "classPaths": ["${workspaceFolder}/bin", "${workspaceFolder}"]
+    }
+  ]
+}

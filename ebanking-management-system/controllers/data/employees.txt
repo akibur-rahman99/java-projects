@@ -1,0 +1,3 @@
+E-1,Employee One,Male,22,employee1@example.com,01700000021,Dhaka,Senior Officer,90000.0
+E-2,Employee Two,Male,22,employee2@example.com,01700000022,Dhaka,Senior Officer,50000.0
+E-3,Employee Three,Male,22,employee3@example.com,01700000023,Dhaka,Senior Officer,100000.0

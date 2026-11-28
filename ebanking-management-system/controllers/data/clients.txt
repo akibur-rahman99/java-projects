@@ -1,0 +1,5 @@
+C-1,Customer One,Male,22,customer1@example.com,01700000011,Dhaka,Platinum
+C-2,Customer Two,Male,22,customer2@example.com,01700000012,Dhaka,Platinum
+C-3,Customer Three,Male,22,customer3@example.com,01700000013,Dhaka,Platinum
+R-1,Customer Four,Male,22,customer4@example.com,01700000014,Dhaka,Platinum
+C-5,Customer Five,Male,22,customer5@example.com,01700000015,Dhaka,Gold

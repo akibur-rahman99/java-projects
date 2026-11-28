@@ -1,0 +1,10 @@
+First Name: Sample
+Last Name: User
+Phone: 01700000041
+Email: sample.user@example.com
+Address: Dhaka
+DOB: 01.01.2000
+Age: 25
+Religion: -
+Username: sampleuser
+Password: samplepass
